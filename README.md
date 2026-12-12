@@ -1,30 +1,24 @@
 # Портфолио Салавата Зайнулина
 
-Одностраничный адаптивный сайт на HTML, CSS и JavaScript. Содержимое основано на `Резюме.docx` и репозиториях GitHub.
+[setterwars.github.io](https://setterwars.github.io/) — одностраничный сайт на HTML, CSS и JavaScript. Для запуска не нужны сборка или установка зависимостей.
 
-## Запуск
+## Локальный запуск
 
-Откройте `index.html` в браузере или запустите локальный сервер:
+Откройте `index.html` в браузере или запустите сервер из корня проекта.
 
 ```bash
 python3 -m http.server 4173
 ```
 
-После этого сайт доступен по адресу <http://localhost:4173/>. Сборка и установка зависимостей не требуются.
+Сайт будет доступен по адресу <http://localhost:4173/>.
 
-## Публикация на GitHub Pages
+## Анимация
 
-Репозиторий `setterwars/setterwars.github.io` публикуется по адресу <https://setterwars.github.io/>. Workflow `.github/workflows/deploy.yml` автоматически выкладывает сайт при каждом push в `main`. В опубликованный артефакт попадают только `index.html`, `styles.css`, `script.js`, `favicon.svg` и PNG-иллюстрации: личное резюме не загружается.
+- В `sculpture.js` рассчитывается трёхмерная форма светящихся нитей и их проекция на Canvas.
+- В `script.js` находятся управление сценой, SVG-иллюстрации и логика интерфейса. Перетаскивание вращает фигуру, стрелки переключают формы, кнопка паузы останавливает движение.
+- При включённой настройке `prefers-reduced-motion` автоматическое движение отключено. При прокрутке за пределы сцены отрисовка приостанавливается.
+- Шрифты Inter и Inter Display хранятся локально. [Лицензия SIL Open Font License](assets/Inter-LICENSE.txt).
 
-1. На GitHub создайте **публичный** репозиторий `setterwars.github.io` без автоматического README и `.gitignore`.
-2. Из папки проекта отправьте уже подготовленный коммит:
+## Публикация
 
-   ```bash
-   git remote add origin https://github.com/setterwars/setterwars.github.io.git
-   git push -u origin main
-   ```
-
-3. В настройках репозитория откройте **Settings → Pages** и выберите **Build and deployment → Source: GitHub Actions**. Если GitHub уже установил этот источник автоматически, менять ничего не нужно.
-4. Дождитесь завершения workflow **Deploy portfolio to GitHub Pages** во вкладке **Actions** и откройте <https://setterwars.github.io/>.
-
-Шрифты загружаются из Google Fonts; при недоступности используются системные альтернативы.
+При отправке изменений в `main` [GitHub Actions](https://github.com/setterwars/setterwars.github.io/actions) проверяет синтаксис JavaScript и публикует сайт на GitHub Pages. Публичные файлы перечислены в [deploy.yml](.github/workflows/deploy.yml). При добавлении новых ресурсов обновите этот список.

@@ -30,10 +30,13 @@ jobs:
           test -s script.js
           test -s favicon.svg
           node --check script.js
+          node --check sculpture.js
       - name: Prepare public files
         run: |
           mkdir -p public
-          cp index.html styles.css script.js favicon.svg ridge.png database.png calendar.png gym.png bot.png public/
+          cp index.html styles.css script.js sculpture.js favicon.svg public/
+          mkdir -p public/assets
+          cp assets/Inter-Regular.woff2 assets/InterDisplay-SemiBold.woff2 assets/Inter-LICENSE.txt public/assets/
           touch public/.nojekyll
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

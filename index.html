@@ -1,99 +1,190 @@
 <!doctype html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#faf7ef" />
-    <meta name="description" content="Салават Зайнулин — DevOps-инженер и backend-разработчик. MCP для PostgreSQL, интеграция с Claude, проекты и опыт." />
-    <title>Салават Зайнулин — DevOps & Backend Engineer</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#07070c">
+    <meta name="description" content="Салават Зайнулин, DevOps-инженер в MWS Lab и backend-разработчик. MCP для PostgreSQL на корпоративной платформе Claude, проекты, стек и контакты.">
+    <title>Салават Зайнулин — DevOps &amp; Backend Engineer</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/InterDisplay-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="sculpture.js"></script>
+    <script defer src="script.js"></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main">Перейти к содержимому</a>
-    <header class="site-header" id="top">
-      <div class="container header-inner">
-        <a class="brand" href="#top" aria-label="Салават Зайнулин — наверх">SZ<span class="brand-dot">.</span></a>
-        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
-          <span></span><span></span>
-        </button>
-        <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
-          <a href="#projects">Проекты</a>
-          <a href="#experience">Опыт</a>
-          <a href="#about">Обо мне</a>
-          <a class="nav-contact" href="#contact">Связаться <span aria-hidden="true">↗</span></a>
-        </nav>
-      </div>
+  <body id="top">
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+      <symbol id="logo" viewBox="0 0 60 32">
+        <path stroke="none" fill="currentColor" d="M29 1H10L1 17h17l-5 8H2l-2 6h17l11-20H12l2-4h12zm5 0h26l-3 6-24 18h17l-3 6H21l3-6L48 7H31z"/>
+      </symbol>
+      <symbol id="github" viewBox="0 0 24 24">
+        <path fill="currentColor" stroke="none" d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.24c-3.34.72-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.48-1.34-5.48-5.94 0-1.32.47-2.39 1.24-3.23-.13-.31-.54-1.53.12-3.19 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.19.77.84 1.24 1.91 1.24 3.23 0 4.62-2.82 5.63-5.5 5.93.43.37.82 1.1.82 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/>
+      </symbol>
+    </svg>
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="wrap">
+      <a class="brand" href="#top" aria-label="Салават Зайнулин"><svg><use href="#logo"/></svg></a>
+      <nav id="nav" aria-label="Навигация">
+        <a href="#projects">Проекты</a>
+        <a href="#experience">Опыт</a>
+        <a href="#skills">Стек</a>
+      </nav>
+      <a class="outline" href="#contact">Связаться <svg class="out"><use href="#arrow"/></svg></a>
+      <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Меню"><i></i><i></i></button>
     </header>
 
     <main id="main">
-      <section class="hero" id="about">
-        <div class="container">
-          <p class="role">DevOps &amp; Backend Engineer</p>
-          <h1>Салават<br>Зайнулин<span>.</span></h1>
-          <p class="bio">DevOps-инженер в MWS Lab и студент Университета Иннополис. Разрабатываю backend, автоматизирую развёртывание сервисов и подключаю ИИ к базам данных.</p>
+      <section id="about" class="hero" aria-label="Обо мне">
+        <div class="wrap hero-inner">
+          <div class="intro">
+            <p class="role mono"><i class="slash"></i>DevOps &amp; Backend Engineer</p>
+            <h1><span><b>Салават</b></span> <span><b>Зайнулин<em>.</em></b></span></h1>
+            <p class="bio">DevOps-инженер в <strong>MWS Lab</strong> и студент Университета Иннополис. Разрабатываю backend, автоматизирую инфраструктуру и подключаю ИИ к базам данных.</p>
+            <div class="actions">
+              <a class="primary" href="#projects">Смотреть проекты <svg class="down"><use href="#arrow"/></svg></a>
+              <a class="github" href="https://github.com/setterwars"><svg><use href="#github"/></svg>GitHub <svg class="out"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+          <div class="stage">
+            <div class="light"></div>
+            <div class="sculpture">
+              <canvas aria-hidden="true"></canvas>
+              <canvas class="bloom" width="92" height="92" aria-hidden="true"></canvas>
+            </div>
+          </div>
+          <div class="hero-bottom">
+            <a class="scroll mono" href="#projects"><i></i>Листайте вниз</a>
+            <div class="controls" role="group" aria-label="Управление 3D-фигурой">
+              <span class="counter mono" aria-live="polite" aria-atomic="true"><span>01</span><i></i>03</span>
+              <button class="prev round" aria-label="Предыдущая фигура"><svg><use href="#arrow"/></svg></button>
+              <button class="next round" aria-label="Следующая фигура"><svg><use href="#arrow"/></svg></button>
+              <button class="pause round" aria-label="Остановить анимацию">
+                <svg viewBox="0 0 24 24"><path class="stop" d="M8 5v14m8-14v14"/><path class="play" d="M7 4v16l13-8Z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="wrap block">
+        <div class="heading" data-enter>
+          <p class="mono section-id">01 / 03</p>
+          <h2>Проекты<em>.</em></h2>
+          <a class="link" href="https://github.com/setterwars?tab=repositories">Все на GitHub <svg class="out"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="projects">
+          <article data-enter>
+            <div class="art database" aria-hidden="true"></div>
+            <div class="info">
+              <h3><button class="detail">MCP для PostgreSQL <svg><use href="#arrow"/></svg></button></h3>
+              <p>Создал MCP-сервер для корпоративной платформы Claude. С ним ИИ-ассистент может работать с данными в экземпляре PostgreSQL прямо из чата.</p>
+              <ul><li>Claude</li><li>MCP</li><li>PostgreSQL</li></ul>
+            </div>
+          </article>
+          <article data-enter>
+            <div class="art calendar" aria-hidden="true"></div>
+            <div class="info">
+              <h3><a href="https://github.com/IU-Capstone-Project-2025/Ego_AI">Ego AI <svg class="out"><use href="#arrow"/></svg></a></h3>
+              <p>Календарь с ИИ-агентом для планирования дня. Руководил командой, проектировал backend и настроил запуск сервисов через Docker Compose.</p>
+              <ul><li>AI Agent</li><li>Backend</li><li>Docker</li></ul>
+            </div>
+          </article>
+          <article data-enter>
+            <div class="art activity" aria-hidden="true"></div>
+            <div class="info">
+              <h3><a href="https://github.com/Fitgym-org/FitGym">FitGym <svg class="out"><use href="#arrow"/></svg></a></h3>
+              <p>Дневник тренировок для браузера и смартфона. Разработал модели данных и API для обеих версий приложения.</p>
+              <ul><li>Backend</li><li>API</li><li>Mobile / Web</li></ul>
+            </div>
+          </article>
+          <article data-enter>
+            <div class="art docs" aria-hidden="true"></div>
+            <div class="info">
+              <h3><a href="https://github.com/setterwars/Context-bot">Context-bot <svg class="out"><use href="#arrow"/></svg></a></h3>
+              <p>Написал Telegram-бота, который составляет краткий пересказ PDF-документа и переводит его на другой язык.</p>
+              <ul><li>Python</li><li>Telegram Bot API</li><li>PDF</li></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="wrap block split">
+        <div class="heading" data-enter>
+          <p class="mono section-id">02 / 03</p>
+          <h2>Опыт и<br>образование<em>.</em></h2>
+        </div>
+        <ol class="timeline">
+          <li data-enter>
+            <span class="mono">02.2026 — сейчас</span>
+            <h3>DevOps-инженер</h3>
+            <strong>MWS Lab</strong>
+            <p>Пишу модули Terraform и настраиваю пайплайны GitLab CI/CD. Разворачиваю инфраструктуру во внутреннем облаке с помощью Terraform и Ansible.</p>
+          </li>
+          <li data-enter>
+            <span class="mono">08.2025 — 05.2026</span>
+            <h3>Разработка на Scala</h3>
+            <strong>Т-Образование</strong>
+          </li>
+          <li data-enter>
+            <span class="mono">2023 — 2027</span>
+            <h3>Бакалавриат</h3>
+            <strong>Университет Иннополис</strong>
+            <p>Средний балл — 4,5.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="skills" class="wrap block split">
+        <div class="heading" data-enter>
+          <p class="mono section-id">03 / 03</p>
+          <h2>Мой стек<em>.</em></h2>
+        </div>
+        <div class="skills">
+          <div data-enter>
+            <h3>Инфраструктура</h3>
+            <ul><li>Docker</li><li>Kubernetes</li><li>Terraform</li><li>Ansible</li><li>GitLab CI/CD</li><li>Linux</li><li>Bash</li></ul>
+          </div>
+          <div data-enter>
+            <h3>Разработка</h3>
+            <ul><li>Python</li><li>Java</li><li>Spring Boot</li><li>FastAPI</li><li>Go</li><li>Scala</li><li>MCP</li></ul>
+          </div>
+          <div data-enter>
+            <h3>Данные</h3>
+            <ul><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Alembic</li></ul>
+          </div>
+          <div data-enter>
+            <h3>Языки</h3>
+            <ul><li>Русский</li><li>Татарский</li><li>Английский C1</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="waves" aria-hidden="true"></div>
+        <div class="wrap" data-enter>
+          <h2>Связаться<em>.</em></h2>
           <div class="actions">
-            <a class="button" href="#projects">Мои проекты ↓</a>
-            <a href="https://github.com/setterwars">GitHub ↗</a>
+            <a class="primary" href="https://t.me/ssllvvtt">Telegram <svg class="out"><use href="#arrow"/></svg></a>
+            <a class="link" href="mailto:salavat45zaynulin@gmail.com">Email <svg class="out"><use href="#arrow"/></svg></a>
+            <a class="link" href="https://github.com/setterwars">GitHub <svg class="out"><use href="#arrow"/></svg></a>
           </div>
         </div>
       </section>
-
-      <section id="projects" class="container">
-        <div class="heading"><h2>Проекты<span>.</span></h2>
-          <a href="https://github.com/setterwars">GitHub ↗</a>
-        </div>
-        <div class="cards">
-          <article>
-            <div class="card-top"><img src="database.png" alt=""><small>Внутренний проект</small></div>
-            <h3>MCP для PostgreSQL</h3>
-            <p>Разработал MCP-сервер для корпоративной платформы Claude. Через него ИИ-ассистент подключается к экземпляру PostgreSQL и работает с данными прямо из чата.</p>
-            <div class="tags"><span>Claude</span><span>MCP</span><span>PostgreSQL</span></div>
-          </article>
-          <article>
-            <div class="card-top"><img src="calendar.png" alt=""><a href="https://github.com/IU-Capstone-Project-2025/Ego_AI" aria-label="Ego AI на GitHub">↗</a></div>
-            <h3>Ego AI</h3>
-            <p>Календарь с ИИ-агентом для планирования дня. Руководил командой, проектировал backend и настроил запуск сервисов через Docker Compose.</p>
-            <div class="tags"><span>AI agent</span><span>Backend</span><span>Docker</span></div>
-          </article>
-          <article>
-            <div class="card-top"><img src="gym.png" alt=""><a href="https://github.com/Fitgym-org/FitGym" aria-label="FitGym на GitHub">↗</a></div>
-            <h3>FitGym</h3>
-            <p>Дневник тренировок для браузера и смартфона. Разработал модели данных и API для обеих версий приложения.</p>
-            <div class="tags"><span>Backend</span><span>API</span><span>Mobile / Web</span></div>
-          </article>
-          <article>
-            <div class="card-top"><img src="bot.png" alt=""><a href="https://github.com/setterwars/Context-bot" aria-label="Context-bot на GitHub">↗</a></div>
-            <h3>Context-bot</h3>
-            <p>Написал Telegram-бота, который составляет краткий пересказ PDF-документа и переводит его на другой язык.</p>
-            <div class="tags"><span>Python</span><span>Telegram Bot API</span><span>PDF</span></div>
-          </article>
-        </div>
-      </section>
-
-      <section class="experience-section section-pad" id="experience" aria-labelledby="experience-title">
-        <div class="container experience-layout">
-          <div class="experience-heading"><h2 id="experience-title">Опыт и <br>образование<span>.</span></h2></div>
-          <div class="timeline">
-            <div class="timeline-item"><span class="timeline-date">02.2026 — сейчас</span><div><h3>DevOps-инженер</h3><p class="timeline-place">MWS Lab</p><p>Разработка Terraform-модулей и GitLab CI/CD-пайплайнов. Развёртывание инфраструктуры с Terraform, Ansible и внутренним облачным сервисом.</p></div></div>
-            <div class="timeline-item"><span class="timeline-date">08.2025 — 05.2026</span><div><h3>Разработка на Scala</h3><p class="timeline-place">Т-Образование</p><p>Курс по разработке на Scala.</p></div></div>
-            <div class="timeline-item"><span class="timeline-date">2023 — 2027</span><div><h3>Бакалавриат</h3><p class="timeline-place">Университет Иннополис</p><p>Учусь в Университете Иннополис. GPA 4.5.</p></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="skills-section section-pad" aria-labelledby="skills-title">
-        <div class="container skills-layout"><div><h2 id="skills-title">Мой стек<span class="accent-period">.</span></h2></div>
-          <div class="skills-groups"><div class="skill-row"><span>01 / Инфраструктура</span><p>Docker · Kubernetes · Terraform · Ansible · GitLab CI/CD · Linux · Bash</p></div><div class="skill-row"><span>02 / Разработка</span><p>MCP · Python · Java · Spring Boot · FastAPI · Go · Scala</p></div><div class="skill-row"><span>03 / Данные</span><p>PostgreSQL · MySQL · MongoDB · Alembic</p></div><div class="skill-row"><span>04 / Языки</span><p>Русский · Татарский · Английский C1</p></div></div>
-        </div>
-      </section>
-
-      <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-inner"><h2 id="contact-title">Связаться<span>.</span></h2><div class="contact-links"><a href="https://t.me/ssllvvtt" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a href="https://github.com/setterwars" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="mailto:salavat45zaynulin@gmail.com">Email ↗</a></div></div></section>
     </main>
-    <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#top" aria-label="Вернуться наверх">SZ<span class="brand-dot">.</span></a><span>Салават Зайнулин © 2026</span><a href="#top">Наверх ↑</a></div></footer>
+    <footer class="wrap">
+      <a class="brand" href="#top" aria-label="Наверх"><svg><use href="#logo"/></svg></a>
+      <span>© 2026 Салават Зайнулин</span>
+      <a class="link" href="#top">Наверх <svg class="up"><use href="#arrow"/></svg></a>
+    </footer>
+    <dialog aria-labelledby="dialog-title">
+      <form method="dialog"><button class="round" aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></svg></button></form>
+      <p class="mono">Внутренний проект</p>
+      <h3 id="dialog-title">MCP для PostgreSQL</h3>
+      <div class="diagram" aria-hidden="true">Claude<i></i><b>MCP</b><i></i>PostgreSQL</div>
+      <p>Я разработал сервер, который связывает корпоративную платформу Claude с экземпляром PostgreSQL через Model Context Protocol (MCP).</p>
+      <p>Пользователь задаёт вопрос в чате. Claude обращается к серверу за данными и использует результат в ответе.</p>
+      <p class="example">Пример вопроса<br>«Сколько заказов поступило за последнюю неделю? Покажи разбивку по дням».</p>
+    </dialog>
   </body>
 </html>
