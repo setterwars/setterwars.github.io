@@ -14,7 +14,7 @@ python3 -m http.server 4173
 
 ## Публикация на GitHub Pages
 
-Репозиторий `setterwars/setterwars.github.io` публикуется по адресу <https://setterwars.github.io/>. Workflow `.github/workflows/deploy.yml` автоматически выкладывает сайт при каждом push в `main`. В опубликованный артефакт попадают только `index.html`, `styles.css`, `script.js` и `favicon.svg`: личное резюме не загружается.
+Репозиторий `setterwars/setterwars.github.io` публикуется по адресу <https://setterwars.github.io/>. Workflow `.github/workflows/deploy.yml` автоматически выкладывает сайт при каждом push в `main`. В опубликованный артефакт попадают только `index.html`, `styles.css`, `script.js`, `favicon.svg` и PNG-иллюстрации: личное резюме не загружается.
 
 1. На GitHub создайте **публичный** репозиторий `setterwars.github.io` без автоматического README и `.gitignore`.
 2. Из папки проекта отправьте уже подготовленный коммит:

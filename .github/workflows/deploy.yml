@@ -33,7 +33,7 @@ jobs:
       - name: Prepare public files
         run: |
           mkdir -p public
-          cp index.html styles.css script.js favicon.svg public/
+          cp index.html styles.css script.js favicon.svg ridge.png database.png calendar.png gym.png bot.png public/
           touch public/.nojekyll
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
